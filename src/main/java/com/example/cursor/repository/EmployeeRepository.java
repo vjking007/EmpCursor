@@ -15,6 +15,7 @@ import java.util.Optional;
  */
 @Repository
 public interface EmployeeRepository extends JpaRepository<Employee, Long> {
+    // Repository interface for Employee CRUD operations
     
     /**
      * Find employees by department
